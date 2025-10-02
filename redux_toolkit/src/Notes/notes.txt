@@ -1,0 +1,10 @@
+link of the official documentation of redux toolkit
+https://redux-toolkit.js.org/tutorials/quick-start
+
+Steps to use redux toolkit in react application
+1. npm install @reduxjs/toolkit react-redux
+2. create a folder named redux in src folder
+3. create a file named Store.js in redux folder
+4. create a file named Slice.js in redux folder
+5. wrap your application with provider in main.jsx file
+6. use useSelector and useDispatch hooks to get and set the state in your component

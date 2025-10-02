@@ -1,0 +1,15 @@
+
+-React Router DOM is a library that lets you create routes in your app (like pages), while still keeping it a SPA.
+
+-install it using the command:
+npm install react-router-dom
+
+3. Basic Structure
+In React Router DOM v6+ (latest):
+BrowserRouter → Parent component that enables routing.
+Routes → Container for all routes.
+Route → Defines one specific path and which component to show.
+Link → Used to navigate between routes (instead of <a>).
+useNavigate → Hook to navigate programmatically (like history.push before).
+useParams → Hook to get route parameters (e.g., /users/5)
+useLocation → Hook to get info about the current URL.
